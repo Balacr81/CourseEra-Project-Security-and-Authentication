@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\tests\\securitytests\\securitytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:tests\\securitytests\\securitytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\tests\\securitytests\\programtestfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:tests\\securitytests\\programtestfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:middleware\\requestloggingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\validators\\inputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:validators\\inputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\models\\userinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:models\\userinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:extensions\\servicecollectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\extensions\\jwtextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:extensions\\jwtextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\secureminimalapi1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:secureminimalapi1.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\extensions\\middlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:extensions\\middlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|d:\\bala work\\course era\\ms full stack dev\\secureminimalapi1\\endpoints\\protectedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EB02C30-7BF6-49B8-85FC-F222F6977E9B}|SecureMinimalApi1.csproj|solutionrelative:endpoints\\protectedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SecurityTests.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\tests\\SecurityTests\\SecurityTests.cs",
+              "RelativeDocumentMoniker": "tests\\SecurityTests\\SecurityTests.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\tests\\SecurityTests\\SecurityTests.cs",
+              "RelativeToolTip": "tests\\SecurityTests\\SecurityTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:51:04.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProgramTestFactory.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\tests\\SecurityTests\\ProgramTestFactory.cs",
+              "RelativeDocumentMoniker": "tests\\SecurityTests\\ProgramTestFactory.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\tests\\SecurityTests\\ProgramTestFactory.cs",
+              "RelativeToolTip": "tests\\SecurityTests\\ProgramTestFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:50:42.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RequestLoggingMiddleware.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middleware\\RequestLoggingMiddleware.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Middleware\\RequestLoggingMiddleware.cs",
+              "RelativeToolTip": "Middleware\\RequestLoggingMiddleware.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAjwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:39:46.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InputValidator.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Validators\\InputValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\InputValidator.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Validators\\InputValidator.cs",
+              "RelativeToolTip": "Validators\\InputValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:39:06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserInput.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Models\\UserInput.cs",
+              "RelativeDocumentMoniker": "Models\\UserInput.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Models\\UserInput.cs",
+              "RelativeToolTip": "Models\\UserInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:38:43.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServiceCollectionExtensions.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\ServiceCollectionExtensions.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Extensions\\ServiceCollectionExtensions.cs",
+              "RelativeToolTip": "Extensions\\ServiceCollectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:17:07.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JwtExtensions.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Extensions\\JwtExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\JwtExtensions.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Extensions\\JwtExtensions.cs",
+              "RelativeToolTip": "Extensions\\JwtExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:16:48.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Services\\TokenService.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Services\\TokenService.cs",
+              "RelativeToolTip": "Services\\TokenService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAiwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:55:36.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T15:59:29.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SecureMinimalApi1.http",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\SecureMinimalApi1.http",
+              "RelativeDocumentMoniker": "SecureMinimalApi1.http",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\SecureMinimalApi1.http",
+              "RelativeToolTip": "SecureMinimalApi1.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-22T15:15:14.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T10:36:55.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MiddlewareExtensions.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Extensions\\MiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\MiddlewareExtensions.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Extensions\\MiddlewareExtensions.cs",
+              "RelativeToolTip": "Extensions\\MiddlewareExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T16:39:58.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-22T15:59:33.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProtectedController.cs",
+              "DocumentMoniker": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Endpoints\\ProtectedController.cs",
+              "RelativeDocumentMoniker": "Endpoints\\ProtectedController.cs",
+              "ToolTip": "D:\\Bala Work\\Course Era\\MS Full Stack Dev\\SecureMinimalApi1\\Endpoints\\ProtectedController.cs",
+              "RelativeToolTip": "Endpoints\\ProtectedController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T15:13:34.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

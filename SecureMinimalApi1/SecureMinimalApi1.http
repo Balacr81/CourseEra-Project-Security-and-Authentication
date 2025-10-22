@@ -1,0 +1,30 @@
+@SecureMinimalApi1_HostAddress = http://localhost:5271
+
+GET {{SecureMinimalApi1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Text;
+using System.Text.Json;
+
+var client = new HttpClient { BaseAddress = new Uri("http://localhost:5271") };
+
+// POST /api/submit
+var input = new { name = "Alice", email = "alice@example.com", password = "P@ssw0rd", age = 30 };
+var resp = await client.PostAsync("/api/submit",
+    new StringContent(JsonSerializer.Serialize(input), Encoding.UTF8, "application/json"));
+resp.EnsureSuccessStatusCode();
+var json = await resp.Content.ReadAsStringAsync();
+using var doc = JsonDocument.Parse(json);
+var token = doc.RootElement.GetProperty("token").GetString();
+
+// Call protected endpoint
+client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", token);
+var adminResp = await client.GetAsync("/admin/data");
+var adminBody = await adminResp.Content.ReadAsStringAsync();
+Console.WriteLine(adminBody);
+
+# Response
